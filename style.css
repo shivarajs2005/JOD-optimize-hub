@@ -1,0 +1,2750 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Montserrat", sans-serif;
+}
+html{
+    scroll-behavior:smooth;
+}
+
+
+/*=========================
+Scroll To Top
+=========================*/
+
+#topBtn{
+
+    position:fixed;
+    bottom:30px;
+    right:30px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#19A600;
+    color:#fff;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    display:none;
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+#topBtn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px rgba(25,166,0,.45);
+
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+    background:#0A0A0A;
+    color:#F5F5F5;
+    line-height:1.6;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a{
+    text-decoration:none;
+    color:#F5F5F5;
+}
+
+/* ===========================
+   List
+=========================== */
+
+ul{
+    list-style:none;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #202020;
+    box-shadow:0 2px 15px rgba(0,0,0,.4);
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo h1{
+    color:#19a600;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+nav ul{
+    display:flex;
+    gap:35px;
+}
+
+nav ul li{
+    list-style:none;
+}
+
+nav ul li a{
+    position:relative;
+    color:#F5F5F5;
+    font-size:16px;
+    font-weight:500;
+    transition:all .3s ease;
+    
+}
+
+
+nav ul li a:hover{
+    color:#3c931d;
+}
+
+/* underline animation */
+header nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#19A600;
+    transition:.3s;
+}
+
+header nav ul li a:hover::after{
+    width:100%;
+}
+
+/* active a  */
+
+nav ul li a.active{
+    color:#19A600;
+}
+
+nav ul li a.active::after{
+    width:100%;
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero h2  span{
+        color: #19a600;
+    }
+
+.hero p{
+    width:700px;
+    max-width:90%;
+    color:#F5F5F5;
+    margin-bottom:35px;
+}
+
+.hero p span{
+        color: #19a600;
+    }
+
+/* ===========================
+   Button
+=========================== */
+
+.hero a{
+
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:#1ea703d8;
+    color:#F5F5F5;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero a:hover{
+
+    background:#258901;
+    transform:translateY(-5px);
+    color: #0A0A0A;
+    box-shadow:0 0 25px rgba(25,166,0,.45);
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    background:#0A0A0A;
+    text-align:center;
+    padding:20px;
+    color:#F5F5F5;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+gap:20px;
+
+}
+
+nav ul{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.hero h2{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+}
+
+/* ========================
+=======================
+====================== 
+                                    gaming style
+                                                                        =================
+                                                                        ======================
+                                                                        ==================  */
+
+            
+/* ===========================
+   Header
+=========================== */
+
+header{
+    /* width: 100%; */
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #202020;
+    box-shadow:0 2px 15px rgba(0,0,0,.4);
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h1{
+    color:#19A600;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+nav ul{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+nav ul li{
+    list-style:none;
+}
+
+nav ul li a{
+    position:relative;
+    color:#F5F5F5;
+    font-size:16px;
+    font-weight:500;
+    transition:all .3s ease;
+}
+
+nav ul li a:hover{
+    color:#19A600;
+}
+
+/* Underline Animation */
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#19A600;
+    transition:.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* Active Page */
+
+nav ul li a.active{
+    color:#19A600;
+}
+
+nav ul li a.active::after{
+    width:100%;
+}
+
+/* ===========================
+   Responsive Navbar
+=========================== */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:20px;
+}
+
+/* ===========================
+   Gaming Hero
+=========================== */
+
+}
+.gaming-hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.gaming-hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+    /* color:#19a600; */
+}
+
+.gaming-hero h1 span{
+    color:#19A600;
+}
+
+.gaming-hero p{
+    width:700px;
+    max-width:90%;
+    color:#F5F5F5;
+    margin-bottom:35px;
+}
+
+/* ===========================
+   Gaming Button
+=========================== */
+
+.btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:#1ea703d8;
+    color:#F5F5F5;
+    font-size:17px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#258901;
+    color:#0A0A0A;
+    transform:translateY(-5px);
+    box-shadow:0 0 25px rgba(25,166,0,.45);
+
+}
+
+.dbtn{
+    display:inline-block;
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:#1ea703d8;
+    color:#F5F5F5;
+    font-size:17px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.dbtn:hover{
+
+    background:#258901;
+    color:#0A0A0A;
+    transform:translateY(-5px);
+    box-shadow:0 0 25px rgba(25,166,0,.45);
+
+}
+
+/* ==========================
+   Toast Notification
+========================== */
+
+.toast{
+
+    position:fixed;
+    top:30px;
+    right:30px;
+
+    background:#19A600;
+    color:#fff;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    font-size:16px;
+    font-weight:600;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+
+    opacity:0;
+
+    transform:translateX(120%);
+
+    transition:.4s;
+
+    z-index:9999;
+
+}
+
+.toast.show{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+/* ===========================
+   Gaming Features
+=========================== */
+
+.gaming-features{
+
+    padding:80px 8%;
+
+}
+
+.gaming-features h2{
+
+    text-align:center;
+    font-size:40px;
+    color:#19a600;
+    margin-bottom:50px;
+
+}
+
+.card-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+
+}
+
+.card{
+
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+    border-color:#19a600;
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+
+}
+
+.card i{
+
+    font-size:45px;
+    color:#19a600;
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    font-size:24px;
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#d9d9d9;
+
+}
+
+/* ===========================
+   Game Mode
+=========================== */
+
+.game-mode{
+
+    padding:80px 8%;
+    text-align:center;
+
+}
+
+.game-mode h2{
+
+    font-size:40px;
+    color:#19a600;
+    margin-bottom:40px;
+
+}
+
+.game-mode ul{
+
+    max-width:700px;
+    margin:auto;
+
+}
+
+.game-mode li{
+
+    background:#111111;
+    border:1px solid #222;
+    padding:18px;
+    margin:15px 0;
+    border-radius:10px;
+    transition:.3s;
+
+}
+
+.game-mode li:hover{
+
+    border-color:#19a600;
+    transform:translateX(10px);
+
+}
+
+/* ===========================
+   Download Section
+=========================== */
+
+.download{
+
+    padding:80px 8%;
+    text-align:center;
+
+}
+
+.download h2{
+
+    font-size:40px;
+    color:#19a600;
+    margin-bottom:20px;
+
+}
+
+.download p{
+
+    width:700px;
+    max-width:90%;
+    margin:auto;
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+   Active Navbar
+=========================== */
+
+.active{
+
+    color:#19a600;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.gaming-hero h1{
+
+    font-size:38px;
+
+}
+
+.gaming-features h2,
+.game-mode h2,
+.download h2{
+
+    font-size:30px;
+
+}
+
+.card{
+
+    padding:20px;
+
+}
+
+.download p{
+
+    font-size:15px;
+
+}
+
+}
+
+/* ========================
+=======================
+====================== 
+                                    emulator style
+                                                                        =================
+                                                                        ======================
+                                                                        ==================  */
+
+    
+/*==================================================
+                HEADER
+==================================================*/
+
+header{
+    width: 100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #202020;
+    box-shadow:0 2px 15px rgba(0,0,0,.4);
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h1{
+    color:#19A600;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+nav ul{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+nav ul li{
+    list-style:none;
+}
+
+nav ul li a{
+    position:relative;
+    color:#F5F5F5;
+    font-size:16px;
+    font-weight:500;
+    transition:all .3s ease;
+}
+
+nav ul li a:hover{
+    color:#19A600;
+}
+
+/* Underline Animation */
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#19A600;
+    transition:.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* Active Page */
+
+nav ul li a.active{
+    color:#19A600;
+}
+
+nav ul li a.active::after{
+    width:100%;
+}
+
+/*==================================================
+                COMMON BUTTON
+==================================================*/
+
+.btn{
+
+    display:inline-block;
+    padding:15px 35px;
+
+    background:#19A600;
+
+    color:#F5F5F5;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#258901;
+
+    color:#0A0A0A;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(25,166,0,.45);
+
+}
+
+/*==================================================
+                FOOTER
+==================================================*/
+
+footer{
+
+    margin-top:80px;
+
+    padding:25px;
+
+    text-align:center;
+
+    background:#111111;
+
+    border-top:1px solid #202020;
+
+}
+
+footer p{
+
+    color:#F5F5F5;
+
+    font-size:15px;
+
+}
+
+/*==================================================
+                SCROLLBAR
+==================================================*/
+
+/* ::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0A0A0A;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#19A600;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#258901;
+
+} */
+
+/* ===========================
+   EMULATOR HERO
+=========================== */
+
+.emulator-hero{
+
+    min-height:90vh;
+    /* width: 700px; */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:40px;
+
+}
+
+.emulator-hero h1{
+
+    font-size:55px;
+    margin-bottom:20px;
+
+}
+
+.emulator-hero h1 span{
+
+    color:#19A600;
+
+}
+
+.emulator-hero p{
+
+    width:700px;
+    max-width:90%;
+    margin-bottom:35px;
+
+}
+
+.emulator-hero .btn{
+
+    margin-top:10px;
+
+}
+
+/* ===========================
+   EMULATOR FEATURES
+=========================== */
+
+.emulator-features{
+
+    padding:80px 8%;
+
+}
+
+.emulator-features h2{
+
+    text-align:center;
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:50px;
+
+}
+
+.card-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+
+}
+
+.card{
+
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+    border-color:#19A600;
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+
+}
+
+.card i{
+
+    font-size:45px;
+    color:#19A600;
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    font-size:24px;
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    font-size:16px;
+    color:#d9d9d9;
+
+}
+
+/* ===========================
+   OPTIMIZATION SECTION
+=========================== */
+
+.optimize-section{
+
+    padding:80px 8%;
+    text-align:center;
+
+}
+
+.optimize-section h2{
+
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:40px;
+
+}
+
+.optimize-section ul{
+
+    max-width:800px;
+    margin:auto;
+
+}
+
+.optimize-section li{
+
+    background:#111111;
+    margin:18px 0;
+    padding:18px;
+    border-radius:10px;
+    border:1px solid #222;
+    transition:.3s;
+
+}
+
+.optimize-section li:hover{
+
+    border-color:#19A600;
+    transform:translateX(8px);
+
+}
+
+/* ===========================
+   DOWNLOAD SECTION
+=========================== */
+
+.download{
+
+    padding:80px 8%;
+    text-align:center;
+
+}
+
+.download h2{
+
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:20px;
+
+}
+
+.download p{
+
+    width:700px;
+    max-width:90%;
+    margin:auto;
+    margin-bottom:35px;
+
+}
+
+.download .btn{
+
+    margin-top:10px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .emulator-hero h1{
+
+        font-size:38px;
+
+    }
+
+    .emulator-hero p{
+
+        font-size:15px;
+
+    }
+
+    .emulator-features h2,
+    .optimize-section h2,
+    .download h2{
+
+        font-size:30px;
+
+    }
+
+    .card{
+
+        padding:20px;
+
+    }
+
+    .card h3{
+
+        font-size:22px;
+
+    }
+
+    .card i{
+
+        font-size:40px;
+
+    }
+
+}
+
+/* ===========================
+   Emulator Responsive
+=========================== */
+
+@media (max-width:992px){
+
+    .emulator-hero h1{
+        font-size:48px;
+    }
+
+    .emulator-hero p{
+        width:90%;
+    }
+
+    .emulator-features h2,
+    .optimize-section h2,
+    .download h2{
+        font-size:36px;
+    }
+
+    .card-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:18px;
+        text-align:center;
+    }
+
+    .emulator-hero{
+        min-height:80vh;
+        padding:30px 20px;
+    }
+
+    .emulator-hero h1{
+        font-size:38px;
+    }
+
+    .emulator-hero p{
+        width:100%;
+        font-size:15px;
+    }
+
+    .emulator-features,
+    .optimize-section,
+    .download{
+        padding:60px 20px;
+    }
+
+    .emulator-features h2,
+    .optimize-section h2,
+    .download h2{
+        font-size:30px;
+    }
+
+    .card-container{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .card{
+        padding:25px;
+    }
+
+    .card i{
+        font-size:40px;
+    }
+
+    .card h3{
+        font-size:22px;
+    }
+
+    .card p{
+        font-size:15px;
+    }
+
+    .optimize-section li{
+        font-size:15px;
+        padding:16px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo h1{
+        font-size:26px;
+    }
+
+    .emulator-hero h1{
+        font-size:32px;
+    }
+
+    .emulator-features h2,
+    .optimize-section h2,
+    .download h2{
+        font-size:26px;
+    }
+
+    .btn{
+        width:100%;
+        text-align:center;
+        padding:14px;
+        font-size:16px;
+    }
+
+}
+
+
+
+/* ========================
+=======================
+====================== 
+                                    download style
+                                                                        =================
+                                                                        ======================
+                                                                        ==================  */
+
+
+
+header{
+    width: 100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #202020;
+    box-shadow:0 2px 15px rgba(0,0,0,.4);
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h1{
+    color:#19A600;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+nav ul{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+nav ul li{
+    list-style:none;
+}
+
+nav ul li a{
+    position:relative;
+    color:#F5F5F5;
+    font-size:16px;
+    font-weight:500;
+    transition:all .3s ease;
+}
+
+nav ul li a:hover{
+    color:#19A600;
+}
+
+/* Underline Animation */
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#19A600;
+    transition:.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* Active Page */
+
+nav ul li a.active{
+    color:#19A600;
+}
+
+nav ul li a.active::after{
+    width:100%;
+}
+
+/* ===========================
+   COMMON RESPONSIVE
+=========================== */
+
+@media (max-width:768px){
+
+    header{
+
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+
+        padding:20px;
+        gap:20px;
+
+    }
+
+    .logo h1{
+
+        font-size:28px;
+
+    }
+
+    nav{
+
+        width:100%;
+
+    }
+
+    nav ul{
+
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:18px;
+
+    }
+
+    nav ul li a{
+
+        font-size:16px;
+
+    }
+
+    .btn{
+
+        display:inline-block;
+        width:220px;
+        text-align:center;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo h1{
+
+        font-size:24px;
+
+    }
+
+    nav ul{
+
+        gap:15px;
+
+    }
+
+    nav ul li a{
+
+        font-size:15px;
+
+    }
+
+    .btn{
+
+        width:100%;
+        max-width:280px;
+        padding:14px 25px;
+        font-size:16px;
+
+    }
+
+}
+
+/* =============== hero=======   */
+
+.download-hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.download-hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.download-hero h1 span{
+    color:#19A600;
+}
+
+.download-hero p{
+    width:700px;
+    max-width:90%;
+    margin-bottom:35px;
+    color:#F5F5F5;
+}
+
+.download-hero .btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:#1ea703d8;
+    color:#F5F5F5;
+    font-size:17px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.download-hero .btn:hover{
+
+    background:#258901;
+
+    color:#0A0A0A;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(25,166,0,.45);
+
+}
+
+/* ===========================
+   Download Files
+=========================== */
+
+.download-files{
+    padding:80px 8%;
+}
+
+.download-files h2{
+    text-align:center;
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:50px;
+    /* display: block; */
+}
+
+ .download-files .download-card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+} 
+
+.download-files .download-card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.download-files .download-card:hover{
+    transform:translateY(-8px);
+    border-color:#19A600;
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+}
+
+.download-files .download-card i{
+    font-size:45px;
+    color:#19A600;
+    margin-bottom:20px;
+}
+
+.download-files .download-card h3{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.download-files .download-card p{
+    margin-bottom:25px;
+    color:#d9d9d9;
+    font-size:16px;
+} 
+
+
+/* new css update for card animation */
+/* ==========================================
+   Downloads Section
+========================================== */
+
+.downloads{
+
+    padding:80px 8%;
+
+}
+
+.section-title{
+
+    font-size:55px;
+    font-weight:700;
+    text-align:center;
+    margin-bottom:50px;
+    color:#F5F5F5;
+
+}
+
+.section-title span{
+
+    color:#19A600;
+
+}
+
+/* ==========================================
+   Download Container
+========================================== */
+
+.download-container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+
+}
+
+/* ==========================================
+   Download Card
+========================================== */
+
+.download-card{
+
+    background:#111111;
+    border:1px solid #1E1E1E;
+    border-radius:15px;
+    padding:25px;
+    transition:.3s;
+
+}
+
+.download-card:hover{
+
+    transform:translateY(-8px);
+    border-color:#19A600;
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+
+}
+
+.download-card h3{
+
+    font-size:24px;
+    font-weight:700;
+    color:#19A600;
+    margin-bottom:15px;
+
+}
+
+.download-card p{
+
+    font-size:16px;
+    color:#D8D8D8;
+    margin-bottom:25px;
+    line-height:1.7;
+
+}
+
+.download-footer{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.file-size{
+
+    font-size:15px;
+    font-weight:600;
+    color:#19A600;
+
+}
+
+.download-btn{
+
+    padding:12px 28px;
+    border:none;
+    border-radius:10px;
+    background:#19A600;
+    color:#F5F5F5;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.download-btn:hover{
+
+    background:#258901;
+    color:#0A0A0A;
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+    .section-title{
+
+        font-size:38px;
+
+    }
+
+    .download-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .download-footer{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+
+    }
+
+    .download-btn{
+
+        width:100%;
+
+    }
+
+}
+
+/* ===========================
+   Search Box
+=========================== */
+
+.search-box{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    margin-bottom:40px;
+
+}
+
+.search-box input{
+
+    width:450px;
+    max-width:100%;
+    padding:15px 20px;
+    border:2px solid #19A600;
+    border-radius:10px;
+    background:#111111;
+    color:#F5F5F5;
+    font-size:16px;
+    outline:none;
+
+}
+
+.search-box input::placeholder{
+
+    color:#999;
+
+}
+
+/* ===========================
+   Download Information
+=========================== */
+
+.download-info{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.download-info h2{
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:40px;
+}
+
+.download-info ul{
+    max-width:700px;
+    margin:auto;
+}
+
+.download-info li{
+    background:#111111;
+    border:1px solid #222;
+    padding:18px;
+    margin:15px 0;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.download-info li:hover{
+    border-color:#19A600;
+    transform:translateX(8px);
+}
+
+/* ===========================
+   Download Button
+=========================== */
+
+.download-files .btn{
+    margin-top:10px;
+}
+
+/* ===========================
+   Download Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .download-hero{
+        padding:30px 20px;
+    }
+
+    .download-hero h1{
+        font-size:38px;
+    }
+
+    .download-hero p{
+        width:100%;
+        font-size:15px;
+    }
+
+    .download-files,
+    .download-info{
+        padding:60px 20px;
+    }
+
+    .download-files h2,
+    .download-info h2{
+        font-size:30px;
+    }
+
+    .download-files .card-container{
+        grid-template-columns:1fr;
+    }
+
+    .download-files .card{
+        padding:25px;
+    }
+
+    .download-files .card h3{
+        font-size:22px;
+    }
+
+    .download-files .card i{
+        font-size:40px;
+    }
+
+    .download-info li{
+        font-size:15px;
+        padding:16px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .download-hero h1{
+        font-size:32px;
+    }
+
+    .download-files h2,
+    .download-info h2{
+        font-size:26px;
+    }
+
+}
+
+
+
+/* ========================
+=======================
+====================== 
+                                    guides style
+                                                                        =================
+                                                                        ======================
+                                                                        ==================  */
+
+
+/* ===========================
+   Guides Hero
+=========================== */
+/* ===========================
+   Download Hero
+=========================== */
+
+
+/*============= header =========  */
+
+header{
+    width: 100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #202020;
+    box-shadow:0 2px 15px rgba(0,0,0,.4);
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h1{
+    color:#19A600;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+nav ul{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+nav ul li{
+    list-style:none;
+}
+
+nav ul li a{
+    position:relative;
+    color:#F5F5F5;
+    font-size:16px;
+    font-weight:500;
+    transition:all .3s ease;
+}
+
+nav ul li a:hover{
+    color:#19A600;
+}
+
+/* Underline Animation */
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#19A600;
+    transition:.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* Active Page */
+
+nav ul li a.active{
+    color:#19A600;
+}
+
+nav ul li a.active::after{
+    width:100%;
+}
+
+/* ===========================
+   COMMON RESPONSIVE
+=========================== */
+
+@media (max-width:768px){
+
+    header{
+
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+
+        padding:20px;
+        gap:20px;
+
+    }
+
+    .logo h1{
+
+        font-size:28px;
+
+    }
+
+    nav{
+
+        width:100%;
+
+    }
+
+    nav ul{
+
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:18px;
+
+    }
+
+    nav ul li a{
+
+        font-size:16px;
+
+    }
+
+    .btn{
+
+        display:inline-block;
+        width:220px;
+        text-align:center;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo h1{
+
+        font-size:24px;
+
+    }
+
+    nav ul{
+
+        gap:15px;
+
+    }
+
+    nav ul li a{
+
+        font-size:15px;
+
+    }
+
+    .btn{
+
+        width:100%;
+        max-width:280px;
+        padding:14px 25px;
+        font-size:16px;
+
+    }
+
+}
+
+/* ============= hero section =============   */
+
+.guides-hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.guides-hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.guides-hero h1 span{
+    color:#19A600;
+}
+
+.guides-hero p{
+    width:700px;
+    max-width:90%;
+    color:#F5F5F5;
+    margin-bottom:35px;
+}
+
+.guides-hero .btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:#1ea703d8;
+    color:#F5F5F5;
+    font-size:17px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.guides-hero .btn:hover{
+
+    background:#258901;
+
+    color:#0A0A0A;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(25,166,0,.45);
+
+}
+
+/* ===========================
+   Guide Section
+=========================== */
+
+.guide-section{
+    padding:80px 8%;
+}
+
+.guide-section h2{
+    text-align:center;
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:50px;
+}
+
+.guide-section .card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.guide-section .card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.guide-section .card:hover{
+    transform:translateY(-8px);
+    border-color:#19A600;
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+}
+
+.guide-section .card i{
+    font-size:45px;
+    color:#19A600;
+    margin-bottom:20px;
+}
+
+.guide-section .card h3{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.guide-section .card p{
+    color:#d9d9d9;
+}
+
+/* ===========================
+   Tips Section
+=========================== */
+
+.tips{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.tips h2{
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:40px;
+}
+
+.tips ul{
+    max-width:750px;
+    margin:auto;
+}
+
+.tips li{
+    background:#111111;
+    border:1px solid #222;
+    padding:18px;
+    margin:15px 0;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.tips li:hover{
+    border-color:#19A600;
+    transform:translateX(8px);
+}
+
+/* ===========================
+   FAQ
+=========================== */
+
+.faq{
+    padding:80px 8%;
+}
+
+.faq h2{
+    text-align:center;
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:50px;
+}
+
+.faq .card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.faq .card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:30px;
+    transition:.3s;
+}
+
+.faq .card:hover{
+    border-color:#19A600;
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+}
+
+.faq .card h3{
+    font-size:22px;
+    margin-bottom:15px;
+    color:#19A600;
+}
+
+.faq .card p{
+    color:#d9d9d9;
+}
+
+/* ===========================
+   Guides Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .guides-hero{
+        padding:30px 20px;
+    }
+
+    .guides-hero h1{
+        font-size:38px;
+    }
+
+    .guides-hero p{
+        width:100%;
+        font-size:15px;
+    }
+
+    .guide-section,
+    .tips,
+    .faq{
+        padding:60px 20px;
+    }
+
+    .guide-section h2,
+    .tips h2,
+    .faq h2{
+        font-size:30px;
+    }
+
+    .guide-section .card-container,
+    .faq .card-container{
+        grid-template-columns:1fr;
+    }
+
+    .guide-section .card,
+    .faq .card{
+        padding:25px;
+    }
+
+    .guide-section .card i{
+        font-size:40px;
+    }
+
+    .guide-section .card h3,
+    .faq .card h3{
+        font-size:22px;
+    }
+
+    .tips li{
+        font-size:15px;
+        padding:16px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .guides-hero h1{
+        font-size:32px;
+    }
+
+    .guide-section h2,
+    .tips h2,
+    .faq h2{
+        font-size:26px;
+    }
+
+}
+
+
+
+/* ========================
+=======================
+====================== 
+                                    about style
+                                                                        =================
+                                                                        ======================
+                                                                        ==================  */
+
+
+
+
+/*============= header =========  */
+
+header{
+    width: 100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:1px solid #202020;
+    box-shadow:0 2px 15px rgba(0,0,0,.4);
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo h1{
+    color:#19A600;
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+nav ul{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+nav ul li{
+    list-style:none;
+}
+
+nav ul li a{
+    position:relative;
+    color:#F5F5F5;
+    font-size:16px;
+    font-weight:500;
+    transition:all .3s ease;
+}
+
+nav ul li a:hover{
+    color:#19A600;
+}
+
+/* Underline Animation */
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#19A600;
+    transition:.3s;
+}
+
+/* nav ul li a:hover::after{
+    width:100%;
+} */
+
+/* Active Page */
+
+nav ul li a.active{
+    color:#19A600;
+}
+
+nav ul li a.active::after{
+    width:100%;
+}
+
+/* ===========================
+   COMMON RESPONSIVE
+=========================== */
+
+@media (max-width:768px){
+
+    header{
+
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+
+        padding:20px;
+        gap:20px;
+
+    }
+
+    .logo h1{
+
+        font-size:28px;
+
+    }
+
+    nav{
+
+        width:100%;
+
+    }
+
+    nav ul{
+
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:18px;
+
+    }
+
+    nav ul li a{
+
+        font-size:16px;
+
+    }
+
+    .btn{
+
+        display:inline-block;
+        width:220px;
+        text-align:center;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo h1{
+
+        font-size:24px;
+
+    }
+
+    nav ul{
+
+        gap:15px;
+
+    }
+
+    nav ul li a{
+
+        font-size:15px;
+
+    }
+
+    .btn{
+
+        width:100%;
+        max-width:280px;
+        padding:14px 25px;
+        font-size:16px;
+
+    }
+
+}
+/* ===========================
+   About Hero
+=========================== */
+
+.about-hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.about-hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.about-hero h1 span{
+    color:#19A600;
+}
+
+.about-hero p{
+    width:700px;
+    max-width:90%;
+    color:#F5F5F5;
+    margin-bottom:35px;
+}
+
+.about-hero  .btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    border:none;
+    border-radius:10px;
+    background:#1ea703d8;
+    color:#F5F5F5;
+    font-size:17px;
+    font-weight:500;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.about-hero .btn:hover{
+
+    background:#258901;
+
+    color:#0A0A0A;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(25,166,0,.45);
+
+}
+
+/* ===========================
+   Mission
+=========================== */
+
+.mission{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.mission h2{
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:50px;
+}
+
+.mission .card{
+    max-width:700px;
+    margin:auto;
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:40px 30px;
+    transition:.3s;
+}
+
+.mission .card:hover{
+    border-color:#19A600;
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+}
+
+.mission .card i{
+    font-size:50px;
+    color:#19A600;
+    margin-bottom:20px;
+}
+
+.mission .card h3{
+    font-size:26px;
+    margin-bottom:15px;
+}
+
+.mission .card p{
+    color:#d9d9d9;
+}
+
+/* ===========================
+   Why Choose Us
+=========================== */
+
+.why-us{
+    padding:80px 8%;
+}
+
+.why-us h2{
+    text-align:center;
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:50px;
+}
+
+.why-us .card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.why-us .card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.why-us .card:hover{
+    transform:translateY(-8px);
+    border-color:#19A600;
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+}
+
+.why-us .card i{
+    font-size:45px;
+    color:#19A600;
+    margin-bottom:20px;
+}
+
+.why-us .card h3{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.why-us .card p{
+    color:#d9d9d9;
+}
+
+/* ===========================
+   Technology
+=========================== */
+
+.technology{
+    padding:80px 8%;
+}
+
+.technology h2{
+    text-align:center;
+    font-size:40px;
+    color:#19A600;
+    margin-bottom:50px;
+}
+
+.technology .card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.technology .card{
+    background:#111111;
+    border:1px solid #222;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.technology .card:hover{
+    border-color:#19A600;
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(25,166,0,.25);
+}
+
+.technology .card i{
+    font-size:50px;
+    color:#19A600;
+    margin-bottom:15px;
+}
+
+.technology .card h3{
+    font-size:22px;
+}
+
+/* ===========================
+   About Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .about-hero{
+        padding:30px 20px;
+    }
+
+    .about-hero h1{
+        font-size:38px;
+    }
+
+    .about-hero p{
+        width:100%;
+        font-size:15px;
+    }
+
+    .mission,
+    .why-us,
+    .technology{
+        padding:60px 20px;
+    }
+
+    .mission h2,
+    .why-us h2,
+    .technology h2{
+        font-size:30px;
+    }
+
+    .why-us .card-container,
+    .technology .card-container{
+        grid-template-columns:1fr;
+    }
+
+    .mission .card,
+    .why-us .card,
+    .technology .card{
+        padding:25px;
+    }
+
+    .mission .card i,
+    .why-us .card i,
+    .technology .card i{
+        font-size:40px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .about-hero h1{
+        font-size:32px;
+    }
+
+    .mission h2,
+    .why-us h2,
+    .technology h2{
+        font-size:26px;
+    }
+
+}
+
+/* ==========================
+   Toast Notification
+========================== */
+.toast{
+
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    background:#19A600;
+    color:#fff;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    font-size:15px;
+    font-weight:500;
+
+    max-width:320px;
+    width:max-content;
+
+    max-height: 60px;
+
+    text-align: center;
+    align-content: center;
+    /* align-items: center; */
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateX(100px);
+
+    transition:.35s ease;
+
+    z-index:9999;
+
+}
+
+.toast.show{
+
+    opacity:1;
+    visibility:visible;
+
+    transform:translateX(0);
+
+}
+
